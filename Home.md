@@ -14,7 +14,9 @@ Domain: https://plshelp.mkdev.ml # Your domain here
 ```
 Make sure you are running Python 3.
 
-`python ––version`
+```
+python ––version
+```
 Create a .env file that includes:
 
 ```
